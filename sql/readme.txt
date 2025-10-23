@@ -1,0 +1,1 @@
+generate promt sql (zahra.sql) di phpmyadmin
